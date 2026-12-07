@@ -27,7 +27,7 @@ S3 (unid. gestoras) ─┘   (arquivos .gz,       └─ raw.unidades_gestoras �
 PowerShell (Windows):
 
 ```powershell
-git clone <repo> ; cd <repo>
+git clone https://github.com/mateusbomfim-ship-it/conecta-bi.git ; cd conecta-bi
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -37,7 +37,7 @@ Copy-Item .env.example .env
 bash (Linux/macOS/Git Bash):
 
 ```bash
-git clone <repo> && cd <repo>
+git clone https://github.com/mateusbomfim-ship-it/conecta-bi.git && cd conecta-bi
 python -m venv .venv && source .venv/bin/activate   # Git Bash: source .venv/Scripts/activate
 pip install -r requirements.txt
 cp .env.example .env
