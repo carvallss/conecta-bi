@@ -1,0 +1,2 @@
+load_id,status,total_pages,pages_ok,total_api,rows_read,distinct_ids,dup_ids,faltando,ok
+20261205T204727,sample,6364,3,636305,300,300,0,636005,False

@@ -1,0 +1,33 @@
+-- Uma linha por carga e por origem (api_contratos, s3_unidades_gestoras, stage).
+CREATE SCHEMA IF NOT EXISTS load;
+CREATE TABLE IF NOT EXISTS load.log (
+    load_id             text        NOT NULL,
+    source              text        NOT NULL,
+    status              text        NOT NULL CHECK (status IN ('running','extracted','completed','partial','sample','failed')),
+    started_at          timestamptz,
+    finished_at         timestamptz,
+    code_version        text,
+    source_path         text,
+    source_etag         text,
+    source_bytes        bigint,
+    total_records_start bigint,
+    total_records_end   bigint,
+    total_pages         int,
+    pages_ok            int,
+    pages_failed        int,
+    rows_read           bigint,
+    distinct_ids        bigint,
+    dup_ids             bigint,
+    inserted            bigint,
+    updated             bigint,
+    unchanged           bigint,
+    rejected            bigint,
+    sentinel_dates      bigint,
+    hist_new            bigint,
+    ug_lidas            bigint,
+    ug_unicas           bigint,
+    ug_versoes_antigas  bigint,
+    ug_duplicadas       bigint,
+    last_error          text,
+    PRIMARY KEY (load_id, source)
+);

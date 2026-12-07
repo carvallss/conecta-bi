@@ -1,0 +1,2 @@
+load_id,status,finished_at,rows_read,distinct_ids,inserted,updated,unchanged,rejected,hist_new,stage_total_agora,stage_soma_agora
+20261205T204727,sample,2026-12-05 17:47:33.470160-03:00,300,300,300,0,0,0,300,300,82779451.56
