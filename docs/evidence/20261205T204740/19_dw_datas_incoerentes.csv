@@ -1,0 +1,10 @@
+item,quantidade
+assinatura vazia,0
+início vazio,360
+término vazio,48
+publicação no DOE vazia,90337
+alguma data fora do calendário (-2),14
+término antes do início,0
+término antes do término original,469
+assinatura depois da data de referência,0
+vigente com término já passado,26771

@@ -1,0 +1,12 @@
+chave,valor,status,atualizado_em
+liberar_valor_atualizado,nao,PENDENTE: confirmar com a consulta 4 e amostra de aditivos,2026-12-13 18:17:57.739785-03:00
+calendario_fim,2060-12-31,decidido,2026-12-13 18:17:57.739785-03:00
+calendario_inicio,1990-01-01,decidido,2026-12-13 18:17:57.739785-03:00
+fornecedor_chave,documento,decidido,2026-12-14 20:24:54.761266-03:00
+liberar_valor_pago,sim,decidido,2026-12-14 20:24:54.761266-03:00
+orgao_nome_sem_adm_direta,menor_ug,decidido,2026-12-14 20:24:54.761266-03:00
+orgao_tipos_adm_direta,DIRETA,decidido,2026-12-14 20:24:54.761266-03:00
+periodo_fim,,decidido,2026-12-13 18:17:57.739785-03:00
+periodo_inicio,2022-01-01,decidido,2026-12-13 18:17:57.739785-03:00
+situacoes_vigentes,EM EXECUÇÃO - NORMAL;VIGENTE;EM ALTERAÇÃO;AGUARDANDO PUBLICAÇÃO DO ADITIVO;AGUARDANDO EMISSÃO DE EMPENHO,decidido,2026-12-14 20:24:54.761266-03:00
+vencimento_faixas_dias,30;60;90,decidido,2026-12-13 18:17:57.739785-03:00

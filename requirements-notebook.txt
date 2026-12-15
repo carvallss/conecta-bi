@@ -1,0 +1,4 @@
+# Dependências extras só para o notebook do Analista (notebooks/). O pipeline usa requirements.txt.
+-r requirements.txt
+jupyterlab>=4,<5
+matplotlib>=3.8,<4

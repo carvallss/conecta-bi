@@ -1,0 +1,7 @@
+grupo,item,quantidade
+contratos,cod_orgao diferente do da UG,199029
+contratos,cod_orgao igual ao da UG,437222
+contratos,sem UG (órgão não encontrado),54
+orgaos,nome via manual,1
+orgaos,nome via ug_adm_direta,99
+orgaos,nome via ug_menor_codigo,39

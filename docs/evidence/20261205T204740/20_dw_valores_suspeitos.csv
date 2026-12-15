@@ -1,0 +1,8 @@
+item,quantidade
+valor_contrato nulo,0
+valor_contrato zero,240
+algum valor negativo,1129
+pago maior que empenhado,719
+empenhado maior que contrato + aditivo,5900
+pago maior que contrato + aditivo,4596
+total de contratos,636305

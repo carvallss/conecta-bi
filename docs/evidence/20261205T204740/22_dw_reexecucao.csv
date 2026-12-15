@@ -1,0 +1,2 @@
+load_id,execucoes,ultima,penultima,fato_linhas,fato_linhas_antes,soma_contrato,soma_contrato_antes,situacao,ok
+20261205T204740,2,2026-12-14 20:45:01.942642-03:00,2026-12-14 20:40:46.022750-03:00,636305,636305,123449621470.2398,123449621470.2398,idênticas,True

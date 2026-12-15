@@ -158,10 +158,18 @@ Todos os integrantes obtêm as mesmas contagens e os mesmos totais.
 ## 11. Conexão do Power BI
 
 - Obter dados → **Banco de dados PostgreSQL**. Servidor `localhost:5432`, banco `conecta_bi`.
-- Use **só as tabelas do DW**, ou a `stage.contratos`, e só de cargas com status `completed` em `load.log`.
+- Use **só as tabelas do schema `dw`** (`fato_contrato`, `dim_*`, `carga_atual`), e só de cargas com status `completed` em `load.log`.
+- Relação ativa: `fato_contrato.sk_data_assinatura` → `dim_data.sk_data`. As outras 4 datas ficam inativas.
 - No Power Query, **apague o passo automático "Tipo Alterado"** das colunas de código (`cod_gestora`, `cod_orgao` e outras). Elas são **Texto**. Se o Power BI converter para número, os zeros à esquerda somem.
 - Valores monetários usam o tipo **Número decimal fixo**, não "Número decimal".
 - Nunca some valores da `stage.contratos_hist`. Ela tem uma linha por versão de cada contrato.
+
+## 11b. DW e notebook do Analista
+
+- O DW (schema `dw`) é montado pelos scripts de `sql/30_dw/` dentro do próprio `load`. **As regras ficam em `sql/30_dw/000_parametros.sql`**: para mudar o período, as faixas de vencimento, as situações vigentes ou a chave do fornecedor, troque o valor ali e rode `python -m pipeline load`.
+- As validações do DW são as de número 11 a 24 em `sql/90_validation/` e rodam no `validate`, como as demais.
+- O notebook `notebooks/etapa2_dw_validacao.ipynb` (só leitura) confere os parâmetros pendentes com os dados, roda as validações e mostra a conciliação para o Power BI. Instale com `pip install -r requirements-notebook.txt` e abra com `jupyter lab`.
+- Consultas de exploração avulsas: `sql/exploracao/` (não rodam no pipeline).
 
 ## 12. Glossário
 
@@ -196,5 +204,5 @@ Os testes unitários não precisam de banco. O teste de integração (`tests/tes
 | Integrante | Papel | Entregas |
 |---|---|---|
 | mateusbomfim-ship-it | Engenheiro de Dados | Extração, raw, controle de carga, execução dos SQLs, evidências, README |
-| _(preencher)_ | Analista de Dados | Modelo da stage e do DW, dicionário, regras, consultas de validação |
+| _(preencher)_ | Analista de Dados | Aprovação da stage, modelo e scripts do DW (`sql/30_dw`), parâmetros, validações 11 a 24, dicionário, notebook |
 | _(preencher)_ | Analista de BI | PBIX, catálogo de indicadores, conciliação com o DW |

@@ -1,0 +1,47 @@
+ordem,posicao,indicador,recorte,item,contratos,valor_contratado
+1,1,Valor total contratado,período,,235287,53285458271.4298
+2,1,Valor total contratado,total geral,,636305,123449621470.2398
+3,1,Top 10 órgãos por valor,período,SECRETARIA DA SAÚDE,82767,14027061384.50
+3,2,Top 10 órgãos por valor,período,SECRETARIA DA EDUCAÇÃO,113959,9097897298.45
+3,3,Top 10 órgãos por valor,período,SUPERINTENDÊNCIA DE OBRAS PÚBLICAS,1341,6064047965.19
+3,4,Top 10 órgãos por valor,período,SECRETARIA DA INFRAESTRUTURA,358,2981510892.83
+3,5,Top 10 órgãos por valor,período,SECRETARIA DOS RECURSOS HÍDRICOS,319,2349872811.14
+3,6,Top 10 órgãos por valor,período,EMPRESA DE TECNOLOGIA DA INFORMAÇÃO DO CEARÁ,523,1955261973.27
+3,7,Top 10 órgãos por valor,período,SECRETARIA DO DESENVOLVIMENTO AGRÁRIO,957,1707895587.16
+3,8,Top 10 órgãos por valor,período,AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DELEGADOS DO EST. DO CEARÁ,281,1660143302.90
+3,9,Top 10 órgãos por valor,período,DEPARTAMENTO ESTADUAL DE TRÂNSITO,4264,1173445512.59
+3,10,Top 10 órgãos por valor,período,SECRETARIA DA PROTEÇÃO SOCIAL,1248,1148781081.09
+4,1,Top 10 fornecedores por valor,período,INSTITUTO DE SAUDE E GESTAO HOSPITALAR [05268526000170],11,3273896080.49
+4,2,Top 10 fornecedores por valor,período,SACYR CONSTRUCCION S/A DO BRASIL [30808507000137],1,1230612738.18
+4,3,Top 10 fornecedores por valor,período,EMPRESA DE TECNOLOGIA DA INFORMACAO DO CEARA ETICE [03773788000167],285,1183925754.37
+4,4,Top 10 fornecedores por valor,período,INSTITUTO AGROPOLOS DO CEARA [04867567000110],42,761793894.53
+4,5,Top 10 fornecedores por valor,período,COMPANHIA CEARENSE DE TRANSPORTES METROPOLITANOS [02003575000193],4,719172724.35
+4,6,Top 10 fornecedores por valor,período,COOPERATIVA DE TRABALHO DE ATENDIMENTO PRE E HOSPITALAR LTDA - COAPH [11768319000188],175,677136879.81
+4,7,Top 10 fornecedores por valor,período,CONSÓRCIO ÁGUAS DO SERTÃO [41825499000153],1,619397128.76
+4,8,Top 10 fornecedores por valor,período,ORGANIZACAO GUIMARAES LTDA [07137359000154],1,547451352.25
+4,9,Top 10 fornecedores por valor,período,INSTITUTO CENTRO DE ENSINO TECNOLOGICO [03021597000149],21,525074622.74
+4,10,Top 10 fornecedores por valor,período,CAIXA ECONOMICA FEDERAL [00360305000104],33,481520930.41
+5,1,Top 10 fornecedores por quantidade,período,EDUQUE & BRINQUE EIRELI - ME [12321127000191],3661,8465911.39
+5,2,Top 10 fornecedores por quantidade,período,T S COMERCIAL DE MEDICAMENTOS REPRESENTAÇAO LTDA -ME [08077211000134],3215,147991851.00
+5,3,Top 10 fornecedores por quantidade,período,M R G DE ARAUJO LTDA [19455654000138],3019,6117136.99
+5,4,Top 10 fornecedores por quantidade,período,EMMARKA DISTRIBUIDORADE MEDICAMENTOS LTDA [09092152000136],2064,76055828.60
+5,5,Top 10 fornecedores por quantidade,período,SANTA BRANCA DISTRIBUIDORA DE MEDICAMENTOS LTDA - EPP [06053353000136],1944,84437472.17
+5,6,Top 10 fornecedores por quantidade,período,UNI HOSPITALAR CEARA LTDA-EPP [21595464000168],1921,138006398.03
+5,7,Top 10 fornecedores por quantidade,período,EXPRESSO DISTRIBUIDORA EIRELI [25179741000102],1831,7380242.52
+5,8,Top 10 fornecedores por quantidade,período,PRISMA DISTRIBUIDORA DE PAPEIS LTDA [06342699000154],1641,9515400.18
+5,9,Top 10 fornecedores por quantidade,período,LUIZ GUSTAVO DA SILVA MATOS [30962920000151],1559,5139001.19
+5,10,Top 10 fornecedores por quantidade,período,M. G. L. DA SILVA LTDA [08091838000140],1409,9004388.29
+6,2022,Evolução por ano de assinatura,período,2022,46746,8064092147.86
+6,2023,Evolução por ano de assinatura,período,2023,46600,7821723363.92
+6,2024,Evolução por ano de assinatura,período,2024,44329,15411715139.86
+6,2025,Evolução por ano de assinatura,período,2025,47668,10949358411.55
+6,2026,Evolução por ano de assinatura,período,2026,49944,11038569208.2398
+7,0,Contratos por faixa de vencimento,total geral,Já terminou,26771,4571582506.32
+7,1,Contratos por faixa de vencimento,total geral,Até 30 dias,31504,5441504399.44
+7,2,Contratos por faixa de vencimento,total geral,31 a 60 dias,630,1522947000.57
+7,3,Contratos por faixa de vencimento,total geral,61 a 90 dias,1510,1982280690.9498
+7,4,Contratos por faixa de vencimento,total geral,Mais de 90 dias,19802,25921588981.64
+7,98,Contratos por faixa de vencimento,total geral,Sem data de término,2,5590820.0
+7,99,Contratos por faixa de vencimento,total geral,Não vigente,556086,84004127071.32
+8,1,Contratos sem órgão no cadastro,período,,0,
+9,1,Contratos sem órgão no cadastro,total geral,,54,419195.06
